@@ -1,36 +1,55 @@
-# Fixed test-statistic checker
+# Accuracy and macro-F1 under shared shard contamination
 
-An offline implementation of P1's "jointly contaminated shards → accuracy and macro-F1 intervals". It trains no model and downloads no data.
+[Mathematical argument](../theory/collective_metrics.md) · [Checker](collective.py) · [Examples](run_examples.py) · [Tests](test_collective.py) · [Audit planning](../planning/README.md)
+
+A contaminated shard can affect many test points at once. This checker selects a common set of affected shard heads across the entire test set, then bounds accuracy and macro-F1 under the allowed changes to those heads.
+
+The calculation is offline and uses fixed predictions. The supplied audit example is a mathematical construction. Its zero findings are an input assumption.
+
+## Run the checks
+
+From the repository root, run the examples and unit tests.
 
 ```powershell
-python -m research.certificates.collective research/experiments/collective_metrics/audit_example.json research/experiments/collective_metrics/audit_certificate.json --method exact
 python -m research.certificates.run_examples
 python -m unittest research.certificates.test_collective -v
 ```
 
-`audit_example.json` is explicitly a hand-constructed mathematical example; its zero audit findings are not measured data. Probability statements in the output are **conditional on** premises such as random sampling, a correct audit and a historically trustworthy core; the program only computes the bounds under these premises.
+For the original example input at `research/experiments/collective_metrics/audit_example.json`, the exact calculation is:
 
-## Input
+```powershell
+$dir = "research/experiments/collective_metrics"
+python -m research.certificates.collective `
+  "$dir/audit_example.json" `
+  "$dir/audit_certificate.json" `
+  --method exact
+```
 
-- `input_kind` must be `head_predictions`.
-- `votes_by_example_and_head` has one test point per row, and each column holds the **class prediction** of the same shard head; it is not per-class vote counts. Column identity must be the same across all points. The planner in `research/planning/` takes per-class vote counts; the two are not interchangeable.
-- `labels` are the fixed test ground truth; `classes` is fixed and at least 2; ties go to the smallest index.
-- Choose one: `budget` is the maximum number of heads that can change; or `audit` supplies a finite population size, a fixed sample size, the number of findings and alpha, which are converted into an upper bound on contaminated documents.
+## Input contract
 
-Under the conditions of a fully trustworthy core, local training and stable IDs, the number of contaminated documents removed can upper-bound the number of affected heads. This conversion cannot be made directly when the shared backbone is contaminated or when one modification spans two IDs.
+Set `input_kind` to `head_predictions`. Each row of `votes_by_example_and_head` represents a test point. Each column contains the class prediction of the same shard head across every row. Preserving that identity is what allows the checker to impose a shared contamination budget.
 
-## Two computations
+The [planner](../planning/README.md) accepts per-class vote counts instead. Those counts discard the head identities needed here.
 
-`component`: for each set of jointly affected heads, bound TP/FP per class, then take a conservative envelope over the F1 components. It does not guarantee that the per-class endpoints are reachable at the same time.
+Supply the fixed test `labels` and the number of `classes`, at least two. Ties go to the smallest class index. Choose one specification for the budget.
 
-`exact`: dynamic programming over TP and prediction counts jointly, giving the exact extremes within the declared relaxation model in which "selected heads can freely change all their outputs". It does not prove that some training set can realize the endpoints. Even a fully exact counting model is still an outer relaxation of actual retraining.
+- `budget` gives the maximum number of heads whose outputs may change.
+- `audit` supplies the finite population size, fixed sample size, number of findings and alpha. The audit calculation converts these into an upper bound on contaminated documents.
 
-Both enumerate the sets of jointly affected heads and keep the constraints shared across test points. When `--max-subsets` or `--max-states` is exceeded they fail; they must not drop the unsearched part and go on issuing a certificate.
+A document bound transfers to a head bound when the shared core is trustworthy, training is local to each shard and stable IDs ensure that deleting one document affects at most one shard. A shared-backbone change or a modification spanning two IDs requires a different conversion.
 
-Numeric endpoints are given both as exact fractions and as an outward-rounded floating-point display. All K classes take part in macro-F1; a class whose true support and predicted support are both 0 contributes 0. This is not a dynamic average over the observed classes.
+## Choosing the calculation
 
-## Statistical semantics
+**`component`** bounds true and false positives for each class within each affected-head set. Combining the component bounds gives a conservative macro-F1 envelope. Different classes may attain their endpoints under different changes.
 
-The audit wrapper gives coverage with respect to the audit's randomness, on a fixed finite corpus. Accuracy and macro-F1 are obtained simultaneously from the same event `K_true <= K_upper`, so alpha does not need to be split in two. It is not a confidence interval for a future population, and it is not an audit method that stays valid under arbitrary early stopping.
+**`exact`** uses dynamic programming over joint true-positive and prediction counts. It finds the attainable extremes in the declared model, where selected heads may freely change every output. Actual retraining can impose additional constraints.
 
-Nothing here proves real corpus rights, timestamps, parsing accuracy, absence of future selection information, training determinism or backbone provenance. The output lists these unverified premises explicitly; the fact that the JSON shows "conditional certificate" is no basis for claiming externally that there is truly no leakage.
+Both methods enumerate shared head subsets. Exceeding `--max-subsets` or `--max-states` stops the calculation. A partial search cannot establish the certificate.
+
+Endpoints are recorded as exact fractions and outward-rounded floating-point displays. Macro-F1 averages over all declared classes. A class with zero true and predicted support contributes zero.
+
+## Interpreting coverage
+
+For a fixed finite corpus and a correctly conducted random audit, both metric bounds follow from the same event, `K_true <= K_upper`. This gives simultaneous coverage at the declared level without splitting alpha between the metrics.
+
+The coverage concerns the audit's randomness. It assumes the sampling design and stopping time were fixed in advance. Future-population performance, corpus rights, timestamp accuracy, parser validity, training determinism and backbone provenance require separate evidence. The output records these premises alongside the bounds.

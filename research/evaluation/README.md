@@ -1,30 +1,62 @@
-# Reproducible evaluation entry point
+# Evaluating fixed sentiment predictions
 
-Run from the repository root; requires Python >=3.10 and NumPy. The research code does not read the network, does not need old checkpoints, and does not modify the old Trial.
+[Metric implementation](evaluate.py) · [Historical reconstruction](reconstruct.py) · [Tests](test_evaluate.py) · [Stage A reproduction](../REPRODUCE.md)
+
+This module reconstructs the earlier financial language-model project's public metrics and evaluates new sets of saved predictions. The two workflows run locally with Python 3.10 or later and NumPy. Neither requires model inference or access to old checkpoints.
+
+## Reconstruct the historical summary
+
+From the repository root, with the earlier project's `source_materials/FinLLM/docs/experiment-results.md` available, run:
 
 ```powershell
 python -m research.evaluation.reconstruct
 python -m unittest research.evaluation.test_evaluate -v
 ```
 
-The first command rebuilds the public summary and overwrites `research/experiments/wp0_1/reconstruction.json`. Random-number results are reproducible under the same NumPy version/seed; the runtime and hardware fields will naturally differ.
+The first command rebuilds and overwrites `research/experiments/wp0_1/reconstruction.json`. It leaves the original experiment untouched. Randomised results depend on the NumPy version and seed. Runtime and hardware fields describe the current run.
 
-For future new experiments, first freeze the model and the test set, then export the per-row predictions to a **local private directory**, one JSON object per line. For example (illustration only, not an existing real sample):
+The source project is [RESEARCH-Financial-Large-Language-Model](https://github.com/LetaoOuyang/RESEARCH-Financial-Large-Language-Model).
+
+## Evaluate a new set of predictions
+
+Freeze the model and test set before exporting one JSON object per row to a local working directory. This example expands a single record for readability. Save each record on one line in the JSONL file.
 
 ```json
-{"id":"row-1","family_id":"family-1","event_id":"event-1","target":"A","available_at":"2024-01-01T12:00:00Z","label":"neutral","prediction":"neutral","baseline_prediction":"bullish"}
+{
+  "id": "row-1",
+  "family_id": "family-1",
+  "event_id": "event-1",
+  "target": "A",
+  "available_at": "2024-01-01T12:00:00Z",
+  "label": "neutral",
+  "prediction": "neutral",
+  "baseline_prediction": "bullish"
+}
 ```
 
-At minimum you need id, label, prediction, and one of family_id/event_id. When comparing systems, baseline_prediction must be present on every row and come from the same row. `available_at` and target are used by the split/deduplication helper functions; do not invent missing times, and do not automatically treat a missing event_id as an independent event.
+Every row needs `id`, `label`, `prediction` and at least one of `family_id` or `event_id`. Paired comparisons require `baseline_prediction` on every row, matched to the same observation.
+
+The split and deduplication helpers use `available_at` and `target`. Preserve unknown dates as unknown and investigate missing event IDs before treating observations as independent.
 
 ```powershell
-python -m research.evaluation.evaluate runs/private/new_predictions.jsonl runs/private/new_metrics.json --repetitions 10000 --seed 130
+python -m research.evaluation.evaluate `
+  runs/private/new_predictions.jsonl `
+  runs/private/new_metrics.json `
+  --repetitions 10000 --seed 130
 ```
 
-This command outputs aggregate statistics and the input SHA256; it does not output text, per-row labels or predictions. You should still check whether the output is fit to publish. It can run from the same repository root on Kaggle/Colab and calls no cloud service; it only summarizes predictions that already exist locally.
+The output contains aggregate statistics and the input SHA-256 digest. It omits source text, individual labels and predictions. Review the aggregate output before publication.
 
-Use `chronological_split(records, train_end, development_end)` to get the preset time split; `deduplicate_events(records)` keeps the earliest view of each reviewed event-target unit. Choosing "one row per event target" changes the estimand and must be fixed before looking at the test labels. Split by complete event family first, then take representative records within each partition by the pre-registered rule; do not first delete late-arriving views and then treat the family as available early.
+## Define the unit of analysis
 
-The cluster bootstrap estimates row-weighted performance: each replicate draws, with replacement, the same number of whole clusters as the original; when cluster sizes differ, the number of resampled rows can differ. If the target is equal weight per event, a different statistic must be defined; the two must not be mixed silently.
+Choose the unit before inspecting test labels. `chronological_split(records, train_end, development_end)` applies the preset time boundaries. Assign complete event families to partitions before selecting representatives within each partition.
 
-Baseline execution order: TF-IDF fits the vocabulary and classifier on the training partition; FinBERT and the small LLM fix the local weight version, the input task/label mapping and the prompt; the same independent new test set is used to generate predictions. This deliverable has no actual FinBERT/LLM results and provides no fabricated baseline table. The original SEntFiN sentiment labels and this project's author stance also cannot be used directly as the same gold.
+`deduplicate_events(records)` keeps the earliest view of a reviewed event-target unit. Deleting late-arriving views before assigning families can make an event appear available earlier than it was. Selecting one row per event-target also changes the quantity being estimated.
+
+The cluster bootstrap estimates **row-weighted performance**. Each replicate samples the original number of whole clusters with replacement. Unequal cluster sizes therefore produce different row counts across replicates. Equal weight per event requires a separately defined statistic.
+
+## Comparing baselines
+
+Fit the TF-IDF vocabulary and classifier on the training partition. For FinBERT or a small LLM, freeze the local weights, task definition, label mapping and prompt before predicting on the same independent test set.
+
+The [SEntFiN baseline](../real_baseline/PROTOCOL.md) uses native entity-sentiment labels. Author stance is a different target. This evaluation module supplies the comparison procedure, with no measured FinBERT or LLM baseline results of its own.

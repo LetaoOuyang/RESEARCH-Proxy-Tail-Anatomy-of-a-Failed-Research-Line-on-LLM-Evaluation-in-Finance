@@ -1,28 +1,67 @@
-# Exact frontier planning for a fixed audit size
+# Planning a fixed-size contamination audit
 
-Run from the repository root; the only dependency is the Python standard library; no network, no training:
+[Frontier calculation](audit_frontier.py) · [Research record](record.md) · [Computed frontier](frontier_results.json) · [Tests](test_audit_frontier.py) · [Metric bounds](../certificates/README.md)
+
+Given a finite population, fixed test predictions and a target fraction of stable labels, the planner finds the smallest audit size that would establish the target **if the audit found zero contaminated documents**.
+
+This distinction matters when budgeting an audit. The calculation gives the sample size needed for a particular outcome. The chance of observing that outcome depends on the unknown contamination count.
+
+## Compute the frontier
+
+Run from the repository root with the Python standard library.
 
 ```powershell
 python -m research.planning.audit_frontier
 python -m unittest research.planning.test_audit_frontier -v
 ```
 
-The first command writes `frontier_results.json`; all N, m and vote counts are hypothetical design values. Rerunning updates the actual elapsed time. `source_hashes.json` records the source bytes used for this check.
-
-Program interface:
+The first command writes `frontier_results.json` using hypothetical population sizes, shard counts and vote patterns. Elapsed time changes on rerun. The [source hashes](source_hashes.json) identify the original calculation inputs.
 
 ```python
-from research.planning.audit_frontier import minimum_zero_audit, coverage_plan
+from research.planning.audit_frontier import (
+    minimum_zero_audit, coverage_plan,
+)
+
 n = minimum_zero_audit(N=1000, B=3, alpha="1/20")
-plan = coverage_plan(1000, [[11,0,0],[8,2,1],[6,5,0]], q="2/3", alpha="1/20")
+votes = [[11, 0, 0], [8, 2, 1], [6, 5, 0]]
+plan = coverage_plan(
+    1000, votes, q="2/3", alpha="1/20"
+)
 ```
 
-`votes[j][c]` is the number of votes for class c received by the j-th fixed test point; all test points must have the same number of shards and classes. Ties go to the smallest class index. alpha and q accept Fraction, integers, or exact decimal/fraction strings, and reject float, to avoid implicit binary approximation changing strict boundaries.
+`minimum_zero_audit` targets the document budget `B`. `coverage_plan` uses the votes to find the budget compatible with a target stable fraction `q` and then computes the audit size.
 
-Important contract:
+`votes[j][c]` counts votes for class `c` at test point `j`. All rows must have the same number of classes and the same total number of shards. Ties go to the smallest class index. Supply `alpha` and `q` as integers, fractions or exact decimal or fraction strings. Floats are rejected to preserve strict decision boundaries.
 
-- The model, shared core, population content version, shard mapping, test points and vote margins, audit size and sampling mechanism are fixed before the audit.
-- Uniform sampling without replacement, and the audit's true judgments are reliable; each contaminated document touches only one shard, and the shared core does not change.
-- This is the smallest fixed n that reaches the target coverage **when the future audit happens to find zero mislabels**. It neither guarantees that zero mislabels will be observed nor predicts the probability of that; the actual population contamination count is unknown, and the gate probability cannot replace the success probability.
-- If x>0, call `research.local.audit.audit_upper(N,n,x,alpha)` and recompute coverage from the actual upper bound; if it fails, report failure. One must not resample or add audits repeatedly until the fixed-time interval looks good and still claim the same alpha guarantee.
-- The output coverage is the label-stable fraction under the specified vote-change mechanism; it is not accuracy, nor does it mean the statistic interval is necessarily useful. A change to an original document ID can touch two shards; the shard budget must be converted, and this deletion-budget interface cannot be called directly.
+The [collective-metric checker](../certificates/README.md) needs individual head predictions because it tracks the same affected heads across test points.
+
+## Conditions for using the result
+
+Before sampling, fix the population version, shared core, model, shard mapping, test points, vote margins, audit size and sampling mechanism.
+
+The calculation assumes uniform sampling without replacement, correct audit judgements and an unchanged shared core. Each contaminated document can affect at most one shard when removed. An edit that changes document IDs can affect two shards and requires a revised budget.
+
+If the actual audit has `x > 0` findings, use `research.local.audit.audit_upper(N, n, x, alpha)` and recompute coverage with that upper bound. Retain a failed decision if the target is missed. Repeatedly extending the sample until a fixed-time interval passes invalidates its original coverage guarantee.
+
+The reported fraction measures label stability under the declared vote changes. Accuracy and the width of a metric interval are separate quantities.
+
+## Comparing audit designs
+
+The later calculations ask when knowing the location of contamination improves on a total-count bound. The [impact analysis](impact_report.md) and [threshold results](threshold_results.json) establish the comparison cases.
+
+**Localisation.** The [protocol](LOCALIZATION_PROTOCOL.md) covers 20 original threshold comparisons, eight conjunctive constructions, 16 star constructions and four cases with analytic bounds only. The strong simple control is `min(Box, TotalK)`. The four bounds-only cases do not establish globally optimal numerical solutions.
+
+[Comparison table](localization_table.md) · [Results](localization_results.json) · [Implementation](run_localization.py)
+
+**Randomisation.** The [protocol](RANDOMIZATION_PROTOCOL.md) evaluates 32 homogeneous threshold constructions. It computes the exact risk at the proposed audit size, the risk with one fewer document and the minimum sample size. The calculation consumes the completed localisation results.
+
+[Comparison table](randomization_table.md) · [Results](randomization_results.json) · [Proof](../theory/randomized_audit.md)
+
+With the preceding threshold inputs in place, run the two calculations in order.
+
+```powershell
+python -m research.planning.run_localization
+python -m research.planning.run_randomization
+```
+
+The [Stage A runner](../REPRODUCE.md) rebuilds the dependencies in sequence. The [original I/O failure record](localization_io_failure.json) preserves the interrupted Windows run. The subsequent regression checks cover replacement of the result file.

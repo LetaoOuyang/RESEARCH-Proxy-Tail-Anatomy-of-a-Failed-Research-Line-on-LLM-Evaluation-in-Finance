@@ -1,17 +1,25 @@
-# The `private/` Folder
+# Row-level research records
 
-The name comes from my local workspace, where row-level files were kept out of shared
-bundles. Nothing here is confidential; the folder is public with the rest of the repository.
+[Stage A reproduction](../REPRODUCE.md) · [Tail-screening reproduction](../tail_screening/REPRODUCE_CURRENT.md) · [Absolute scoring](../absolute_scoring/REPRODUCE.md)
 
-| Folder | Contents |
-|---|---|
-| [real_baseline/](real_baseline/) | SEntFiN entity rows (MIT licence, see `source_materials/`), the fixed train/development/test splits, quarantined rows, the saved TF-IDF models and per-row predictions. Used in Stages A, B and C |
-| [agent_tail_pilot/](agent_tail_pilot/) | Stage B development pilot: two prompt versions × two input orders × two models, raw rankings of 128 headlines |
-| [agent_tail_methods/stage1_n32/](agent_tail_methods/stage1_n32/) | Stage B stage 1: every pairwise and ranking input, raw judgement, mapping and seed for 32 fresh headlines |
-| [agent_tail_methods/stage2_n128_sol/](agent_tail_methods/stage2_n128_sol/) | Stage B stage 2: eight inputs and eight raw rankings for 128 fresh headlines |
+The name `private/` comes from my original working directory, where row-level files were kept separate from shared summaries. The analysis scripts retain these paths. The directory name describes that workflow and carries no confidentiality designation.
 
-The folder keeps its name because the analysis scripts refer to `research/private/...`.
+## Data shared across stages
 
-The saved model `real_baseline/trained/models/entity_only_tfidf_lr.joblib` is a binary scikit-learn
-pickle; its vocabulary contains a few non-English entity strings from the source data, left as they
-are.
+[real baseline](real_baseline/) is the working location for SEntFiN entity rows, fixed train/development/test splits, quarantined rows, fitted lexical models and per-row predictions. Stages A, B and C use these records.
+
+The [preparation guide](../real_baseline/PREPARE_README.md) and [accounting record](../real_baseline/PREPARATION_ACCOUNTING.md) explain how the rows were constructed. The [aggregate manifest](../real_baseline/aggregate_manifest.json) records the baseline run.
+
+The [SEntFiN source and MIT licence](../../source_materials/FinLLM/data/raw/candidates/sentfin/) come from [RESEARCH-Financial-Large-Language-Model](https://github.com/LetaoOuyang/RESEARCH-Financial-Large-Language-Model). The trainer verifies the source fingerprint before fitting.
+
+The saved `real_baseline/trained/models/entity_only_tfidf_lr.joblib` is a binary scikit-learn pickle. Its vocabulary retains the source data's non-English entity strings.
+
+## Tail-screening records
+
+The Stage B scripts use three working locations for the original model inputs and judgements.
+
+- [agent tail pilot](agent_tail_pilot/) holds the development pilot on 128 headlines, with two prompts, two input orders and two models. See the [pilot record](../tail_screening/agent_pilot.md).
+- [agent tail methods · stage1 n32](agent_tail_methods/stage1_n32/) holds the pairwise and ranking inputs, judgements, mappings and seeds for 32 fresh headlines. See the [first-stage report](../tail_screening/stage1_report.md).
+- [agent tail methods · stage2 n128 sol](agent_tail_methods/stage2_n128_sol/) holds eight inputs and eight raw rankings for 128 fresh headlines. See the [confirmation report](../tail_screening/stage2_report.md).
+
+The [saved baseline results](../tail_screening/baseline_results.json), [first-stage measurements](../tail_screening/methods_stage1_all.json) and [confirmation results](../tail_screening/validation_stage2.json) provide the aggregate evidence. The [measurement audit](../tail_screening/review_measurements.py) checks them against the saved individual responses.

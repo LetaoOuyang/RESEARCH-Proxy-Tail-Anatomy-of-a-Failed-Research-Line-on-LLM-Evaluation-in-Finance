@@ -1,31 +1,35 @@
-# Report
+# Proxy Tail: Anatomy of a Failed Research Line on LLM Evaluation in Finance
 
-**[Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf](Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf)** — *Proxy Tail: Anatomy of a Failed Research Line on LLM Evaluation in
-Finance*, by Letao (Theodore) Ouyang. Ten pages in the ACL format: the research route with the
-reasoning at each fork, a root-cause analysis, the results that survive, the practical significance
-of the failure, a hindsight audit of what each stage cost and what would have closed it sooner, and
-five questions for the next project.
+**Letao (Theodore) Ouyang** · Independent research · November 2026
 
-## Building
+[Read the report (PDF)](Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf) · [LaTeX](src/main.tex) · [Source files](src/) · [Bibliography](src/references.bib) · [Research record](../research/README.md) · [Citation](../CITATION.cff)
 
-The source is in [`src/`](src/): `main.tex`, `references.bib`, and the official ACL style files
-`acl.sty` and `acl_natbib.bst` (from
-[acl-org/acl-style-files](https://github.com/acl-org/acl-style-files), commit `d5adc82`). The
-figures are drawn with TikZ inside `main.tex`. [`figures/`](figures/) holds PNG crops of Figures 1
-and 2 from the built PDF.
+This ten-page report reconstructs five stages of research on financial LLM evaluation. It follows the decisions behind four changes of direction and asks how early the evidence justified stopping.
 
-With [Tectonic](https://tectonic-typesetting.github.io/):
+The rounding study illustrates the central problem. A precision audit identified 123 of 1,147 FinQA test questions where the printed inputs leave the answer undetermined at 1%. In a separate scoring experiment, input precision alone explained none of the 68 rejected answers. The report traces that difference back to the definition of the benchmark.
+
+## Reading the evidence
+
+- [Figure 1](figures/route.png) follows the research route. Read it alongside the decision log for the reasoning at each fork. The [extended route](../docs/research-route.md) connects individual tests to their results and prior work.
+- [Figure 2](figures/consequence_chain.png) follows the rounding finding through official scoring, model behaviour, filing consistency and comparison questions. The [underlying audit](../research/t1g_consequence/ONE_PAGE.md) gives the individual counts.
+- The hindsight audit compares the work undertaken with the earliest test that could have closed each stage. Its effort estimates are retrospective. The appendix collects the main rounding results.
+
+The author set the research constraints and made every decision to continue or stop. The report documents the use of AI assistants in implementation, literature searches, review and drafting. Semantic reviews and adjudications were model-based.
+
+## Building the PDF
+
+The figures are drawn with TikZ in [main.tex](src/main.tex). The [PNG files](figures/) are crops from the built PDF. The ACL style files [acl.sty](src/acl.sty) and [acl_natbib.bst](src/acl_natbib.bst) come from [acl-org/acl-style-files](https://github.com/acl-org/acl-style-files), commit `d5adc82`.
+
+Run either sequence from the repository root. The published PDF was built with [Tectonic](https://tectonic-typesetting.github.io/) 0.15.0.
 
 ```sh
 cd report/src
 tectonic main.tex
 ```
 
-With a TeX Live or MiKTeX installation:
+With TeX Live or MiKTeX, use the following sequence to resolve the bibliography and cross-references.
 
 ```sh
 cd report/src
 pdflatex main && bibtex main && pdflatex main && pdflatex main
 ```
-
-The PDF in this folder was built with Tectonic 0.15.0.
