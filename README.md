@@ -9,7 +9,15 @@
 
 I found **123 of 1,147 FinQA test questions (10.7%)** where an answer can move more than 1% from the reference while every input still rounds to the figure on the page. In a [matched study of 392 model responses](research/t1c_models/README.md), input rounding alone explained none of the 68 official rejections.
 
-<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="Does rounding actually change the score? 123 of 1,147 test questions could move beyond my 1% tolerance. Separate the audit threshold from the scoring rule. Both programs start from the same printed numbers. Check the rejected answers against that rule. Input rounding alone explained 0 of 68 rejections in 392 responses. Trace changes to the digits in the output. I kept the precision rule and dropped the claim that uncertain inputs explained the rejections." width="100%" height="536" align="top"></a></p>
+<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proxy-tail" title="Explore this study in the Research Atlas"><img src="assets/readme/research-map.svg" alt="Does rounding actually change the score? 123 of 1,147 test questions could move beyond my 1% tolerance. Separate the audit threshold from the scoring rule. Both programs start from the same printed numbers. Check the rejected answers against that rule. Input rounding alone explained 0 of 68 rejections in 392 responses. Trace changes to the digits in the output. I kept the precision rule and dropped the claim that uncertain inputs explained the rejections." width="100%" height="536" align="top"></a><br>
+<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=proxy-tail&amp;step=E10#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Testing the scorer" width="100%" height="66" align="top"></a></p>
+
+<details>
+<summary>Could input rounding explain the rejected answers?</summary>
+
+My 1% precision test flagged **123 of 1,147** FinQA questions after review. The official scorer compares answers computed from the same printed inputs. Across 392 model responses, rounding alone explained **none of the 68 rejections**. I then tested whether the models could judge the precision of their own answers.
+
+</details>
 
 <details>
 <summary>Full research map · 48 steps and 52 connections</summary>
