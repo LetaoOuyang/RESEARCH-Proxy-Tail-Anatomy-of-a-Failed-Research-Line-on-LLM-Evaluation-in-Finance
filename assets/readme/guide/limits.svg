@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="100%" height="42">
+<title id="label">Limits</title>
+<style>
+.ink{fill:#33343b}.pen{stroke:#48547c}.number{fill:#51628a}
+.paper{fill:#f2f5fa}.edge{fill:#c9d4e5}.dot{fill:#8294b4}
+@media(prefers-color-scheme:dark){
+ .ink{fill:#edf2fa}.pen{stroke:#a8c6e9}.number{fill:#b7d1ef}
+ .paper{fill:#1a2230}.edge{fill:#394961}.dot{fill:#92aad1}
+}
+.plain,.mini,.tiny{display:none}
+@media(max-width:92px){.full{display:none}.plain{display:inline}}
+@media(max-width:62px){.plain{display:none}.mini{display:inline}}
+@media(max-width:53px){.mini{display:none}.tiny{display:inline}}
+</style>
+<defs>
+<path id="g0" d="M50 0 50 31 194 44H207L206 0ZM149 0Q151 84 151 168Q151 251 151 328V392Q151 478 151 563Q151 649 149 733H263Q261 649 261 563Q260 477 260 386V326Q260 252 261 168Q261 85 263 0ZM206 0 207 35H561L508 8L550 202H596L591 0ZM50 702V733H366V702L220 690H194Z"/>
+<path id="g1" d="M42 0V29L150 39H193L300 29V0ZM120 0Q121 25 122 66Q123 107 123 152Q124 197 124 231V296Q124 347 123 386Q122 425 120 462L35 467V492L215 536L228 528L225 383V231Q225 197 225 152Q226 107 227 66Q227 25 228 0ZM167 655Q141 655 122 672Q103 690 103 718Q103 745 122 763Q141 780 167 780Q194 780 213 763Q232 745 232 718Q232 690 213 672Q194 655 167 655Z"/>
+<path id="g2" d="M40 0V29L147 39H191L296 29V0ZM117 0Q119 25 119 66Q120 107 120 152Q121 197 121 231V298Q121 348 120 386Q120 423 117 460L33 466V491L203 536L216 528L223 415V412V231Q223 197 223 152Q224 107 224 66Q225 25 226 0ZM372 0V29L477 39H522L625 29V0ZM449 0Q450 25 451 66Q451 106 452 151Q452 196 452 231V350Q452 421 430 450Q408 479 369 479Q332 479 290 454Q247 429 200 374L192 413H205Q252 475 303 507Q353 539 409 539Q477 539 514 494Q551 450 551 349V231Q551 196 552 151Q552 106 553 66Q554 25 555 0ZM702 0V29L805 39H851L956 29V0ZM777 0Q779 25 779 66Q780 106 780 151Q781 196 781 231V350Q781 424 759 451Q736 479 695 479Q658 479 617 457Q575 434 528 379L519 421H533Q580 482 630 511Q680 539 734 539Q807 539 844 494Q881 449 881 349V231Q881 196 882 151Q882 106 883 66Q883 25 884 0Z"/>
+<path id="g3" d="M160 485V523H350V485ZM239 -15Q173 -15 141 19Q108 52 108 123Q108 149 109 169Q109 189 109 217V485H14V516L130 526L111 512L147 681H215L211 508V496V120Q211 75 229 55Q246 35 279 35Q300 35 316 41Q333 48 353 61L368 44Q347 15 315 0Q284 -15 239 -15Z"/>
+<path id="g4" d="M226 -15Q175 -15 133 -4Q92 6 51 27L53 150H101L128 19L87 22V58Q116 39 147 29Q178 18 220 18Q284 18 317 44Q350 69 350 111Q350 147 328 170Q306 193 245 212L192 231Q130 252 93 288Q57 324 57 382Q57 449 108 494Q160 539 255 539Q301 539 338 528Q375 517 414 494L409 382H365L336 505L372 497V465Q341 486 314 495Q288 505 256 505Q201 505 173 481Q144 456 144 417Q144 383 167 361Q190 338 245 320L298 302Q374 276 407 239Q440 201 440 147Q440 100 416 63Q391 26 343 6Q296 -15 226 -15Z"/>
+</defs>
+<rect class="paper" width="100%" height="42"/><rect class="edge" x="0" y="12" width="1" height="18"/><svg x="50%" y="21" width="1" height="1" overflow="visible"><g class="full"><g transform="translate(13 0)"><g transform="translate(-49.362 -9) scale(0.75)"><path d="M4 5.5H15M4 11.5H12M4 17.5H9M12.5 16.5L15.6 19.5L21 12" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(-23.362 5.18)"><g class="ink" transform="translate(0 0) scale(0.0148 -0.0148)"><use href="#g0" x="0"/><use href="#g1" x="631"/><use href="#g2" x="969"/><use href="#g1" x="1956"/><use href="#g3" x="2294"/><use href="#g4" x="2674"/></g></g></g></g><g class="plain"><g transform="translate(-23.362 5.18)"><g class="ink" transform="translate(0 0) scale(0.0148 -0.0148)"><use href="#g0" x="0"/><use href="#g1" x="631"/><use href="#g2" x="969"/><use href="#g1" x="1956"/><use href="#g3" x="2294"/><use href="#g4" x="2674"/></g></g></g><g class="mini"><g transform="translate(-21.31 4.725)"><g class="ink" transform="translate(0 0) scale(0.0135 -0.0135)"><use href="#g0" x="0"/><use href="#g1" x="631"/><use href="#g2" x="969"/><use href="#g1" x="1956"/><use href="#g3" x="2294"/><use href="#g4" x="2674"/></g></g></g><g class="tiny"><g transform="translate(-19.416 4.305)"><g class="ink" transform="translate(0 0) scale(0.0123 -0.0123)"><use href="#g0" x="0"/><use href="#g1" x="631"/><use href="#g2" x="969"/><use href="#g1" x="1956"/><use href="#g3" x="2294"/><use href="#g4" x="2674"/></g></g></g></svg>
+</svg>

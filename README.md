@@ -3,11 +3,22 @@
 # Proxy Tail
 
 *Anatomy of a Failed Research Line on LLM Evaluation in Finance*<br>
-**Letao (Theodore) Ouyang** · Independent research · November 2026
+**Letao (Theodore) Ouyang** · Independent research · November 2026
 
-[Report](report/Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf) · [Research record](research/README.md) · [Reproduce](REPRODUCE.md) · [Code](research/tail_screening/review_measurements.py)
+<p><a href="report/Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf" title="Report"><img src="assets/readme/report.svg" alt="Report" width="23%" height="48" align="top"></a><a href="research/README.md" title="Research record"><img src="assets/readme/record.svg" alt="Research record" width="32%" height="48" align="top"></a><a href="REPRODUCE.md" title="Reproduce"><img src="assets/readme/reproduce.svg" alt="Reproduce" width="27%" height="48" align="top"></a><a href="research/tail_screening/review_measurements.py" title="Code"><img src="assets/readme/code.svg" alt="Code" width="18%" height="48" align="top"></a></p>
 
 I found **123 of 1,147 FinQA test questions (10.7%)** where an answer can move more than 1% from the reference while every input still rounds to the figure on the page. In a [matched study of 392 model responses](research/t1c_models/README.md), input rounding alone explained none of the 68 official rejections.
+
+<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="Does rounding actually change the score? 123 of 1,147 test questions could move beyond my 1% tolerance. Separate the audit threshold from the scoring rule. Both programs start from the same printed numbers. Check the rejected answers against that rule. Input rounding alone explained 0 of 68 rejections in 392 responses. Trace changes to the digits in the output. I kept the precision rule and dropped the claim that uncertain inputs explained the rejections." width="100%" height="536" align="top"></a></p>
+
+<details>
+<summary>Full research map · 48 steps and 52 connections</summary>
+
+<p><a href="assets/route.webp"><img src="assets/route.webp" alt="Does rounding actually change the score? The full network links 48 steps of the argument. The accompanying research notes explain each connection." width="100%"></a></p>
+
+[Read the reasoning behind each connection](docs/research-route.md)
+
+</details>
 
 The distinction was visible in the scorer. I chose the 1% band for the precision audit. The [FinQA evaluator](https://github.com/czyssrs/FinQA/blob/0f16e2867befa6840783e58be38c9efb9229d742/code/evaluate/evaluate.py) compares program results at five decimal places. The reference program and the model both start from the printed figures. Neither needs the values the company rounded away.
 
@@ -39,7 +50,15 @@ The rounding study alone took more than 1,500 question-level model sessions. Rea
 
 ## Evidence and replication
 
-[Report and figures](report/) · [LaTeX source](report/src/) · [Stage files](research/) · [Source materials](source_materials/)
+<details>
+<summary>Report files and underlying research</summary>
+
+- [Report and figures](report/)
+- [LaTeX source](report/src/)
+- [Stage files](research/)
+- [Source materials](source_materials/)
+
+</details>
 
 The [offline runner](research/reproduce.py) checks the first stage. The [measurement audit](research/tail_screening/review_measurements.py) recomputes the screening results from saved responses. The [rounding study](research/t1g_consequence/RUN.md) documents the prediction and the independent dataset check.
 
@@ -51,8 +70,15 @@ The [FinQA](research/t1_rounding/sources.md) and [TAT-QA](research/t1g_consequen
 
 Letao (Theodore) Ouyang. 2026. [*Proxy Tail: Anatomy of a Failed Research Line on LLM Evaluation in Finance*](https://github.com/LetaoOuyang/RESEARCH-Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance/blob/main/report/Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf).
 
-[CITATION.cff](CITATION.cff) · [Report and build instructions](report/README.md) · [Research record](research/README.md)
+<details>
+<summary>Citation and report sources</summary>
 
-[theodore.oy2025@gmail.com](mailto:theodore.oy2025@gmail.com) · [10@alumni.duke.edu](mailto:10@alumni.duke.edu)
+- [CITATION.cff](CITATION.cff)
+- [Report and build instructions](report/README.md)
+- [Research record](research/README.md)
+
+</details>
+
+<p align="center"><sub><a href="mailto:theodore.oy2025@gmail.com">theodore.oy2025@gmail.com</a> · <a href="mailto:10@alumni.duke.edu">10@alumni.duke.edu</a></sub></p>
 
 © Letao (Theodore) Ouyang. All rights reserved.

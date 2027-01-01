@@ -1,6 +1,6 @@
 # T1b · Can other disclosures resolve rounding uncertainty?
 
-[One-page summary](ONE_PAGE.md) · [Full report and replication](REPORT.md) · [Protocol](protocol.md) · [Solver notes](solver_notes.md) · [Exact solver](exact_solver.py)
+<p><a href="ONE_PAGE.md" title="One-page summary"><img src="../../assets/readme/guide/summary.svg" alt="One-page summary" width="25%" height="42" align="top"></a><a href="REPORT.md" title="Full report and replication"><img src="../../assets/readme/guide/report-link.svg" alt="Full report and replication" width="21%" height="42" align="top"></a><a href="protocol.md" title="Protocol"><img src="../../assets/readme/guide/protocol-link.svg" alt="Protocol" width="22%" height="42" align="top"></a><a href="solver_notes.md" title="Solver notes"><img src="../../assets/readme/guide/notes.svg" alt="Solver notes" width="16%" height="42" align="top"></a><a href="exact_solver.py" title="Exact solver"><img src="../../assets/readme/guide/solver.svg" alt="Exact solver" width="16%" height="42" align="top"></a></p>
 
 **139 of 1,147 FinQA test questions (12.12%) remained undetermined at the 1% audit tolerance after this stage.** The test used the full FinQA question context specified in advance.
 

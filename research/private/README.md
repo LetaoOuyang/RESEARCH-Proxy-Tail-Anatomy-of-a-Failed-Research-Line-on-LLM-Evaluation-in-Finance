@@ -1,6 +1,6 @@
 # Row-level research records
 
-[Stage A reproduction](../REPRODUCE.md) · [Tail-screening reproduction](../tail_screening/REPRODUCE_CURRENT.md) · [Absolute scoring](../absolute_scoring/REPRODUCE.md)
+<p><a href="../REPRODUCE.md" title="Stage A reproduction"><img src="../../assets/readme/guide/stage-a.svg" alt="Stage A reproduction" width="32%" height="42" align="top"></a><a href="../tail_screening/REPRODUCE_CURRENT.md" title="Tail-screening reproduction"><img src="../../assets/readme/guide/screening.svg" alt="Tail-screening reproduction" width="36%" height="42" align="top"></a><a href="../absolute_scoring/REPRODUCE.md" title="Absolute scoring"><img src="../../assets/readme/guide/scoring.svg" alt="Absolute scoring" width="32%" height="42" align="top"></a></p>
 
 The name `private/` comes from my original working directory, where row-level files were kept separate from shared summaries. The analysis scripts retain these paths. The directory name describes that workflow and carries no confidentiality designation.
 

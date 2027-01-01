@@ -1,6 +1,7 @@
 # Point-in-time snapshots from a versioned event log
 
-[Protocol](PROTOCOL.md) · [Non-interference argument](../theory/pit_noninterference.md) · [Pipeline](pipeline.py) · [Check record](record.md) · [Results](results.json) · [Tests](test_pipeline.py)
+<p><a href="PROTOCOL.md" title="Protocol"><img src="../../assets/readme/guide/protocol.svg" alt="Protocol" width="34%" height="42" align="top"></a><a href="../theory/pit_noninterference.md" title="Non-interference argument"><img src="../../assets/readme/guide/proof-link.svg" alt="Non-interference argument" width="32%" height="42" align="top"></a><a href="pipeline.py" title="Pipeline"><img src="../../assets/readme/guide/pipeline.svg" alt="Pipeline" width="34%" height="42" align="top"></a><br>
+<a href="record.md" title="Check record"><img src="../../assets/readme/guide/run-log.svg" alt="Check record" width="34%" height="42" align="top"></a><a href="results.json" title="Results"><img src="../../assets/readme/guide/results.svg" alt="Results" width="32%" height="42" align="top"></a><a href="test_pipeline.py" title="Tests"><img src="../../assets/readme/guide/tests.svg" alt="Tests" width="34%" height="42" align="top"></a></p>
 
 A historical preprocessing run should give the same result after later revisions arrive. This reference implementation projects an event log at a knowledge cutoff before filtering documents, resolving duplicates, sampling, splitting and selecting a tokenizer.
 

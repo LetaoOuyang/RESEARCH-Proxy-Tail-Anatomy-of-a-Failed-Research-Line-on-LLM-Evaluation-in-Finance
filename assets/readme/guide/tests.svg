@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="100%" height="42">
+<title id="label">Tests</title>
+<style>
+.ink{fill:#33343b}.pen{stroke:#48547c}.number{fill:#51628a}
+.paper{fill:#f2f5fa}.edge{fill:#c9d4e5}.dot{fill:#8294b4}
+@media(prefers-color-scheme:dark){
+ .ink{fill:#edf2fa}.pen{stroke:#a8c6e9}.number{fill:#b7d1ef}
+ .paper{fill:#1a2230}.edge{fill:#394961}.dot{fill:#92aad1}
+}
+.plain,.mini,.tiny{display:none}
+@media(max-width:83px){.full{display:none}.plain{display:inline}}
+@media(max-width:53px){.plain{display:none}.mini{display:inline}}
+@media(max-width:44px){.mini{display:none}.tiny{display:inline}}
+</style>
+<defs>
+<path id="g0" d="M170 0V31L321 44H351L504 31V0ZM280 0Q282 84 282 169Q283 254 283 340V392Q283 478 282 563Q282 648 280 733H393Q392 649 391 564Q391 478 391 392V341Q391 255 391 170Q392 85 393 0ZM22 536 29 733H644L651 536H604L562 733L613 697H60L111 733L69 536Z"/>
+<path id="g1" d="M308 -15Q232 -15 172 16Q113 47 79 109Q45 171 45 261Q45 348 81 410Q116 472 174 505Q233 539 300 539Q369 539 417 510Q464 482 489 434Q514 387 514 326Q514 290 508 266H91V298H368Q397 298 407 313Q417 329 417 363Q417 427 385 467Q353 506 297 506Q257 506 224 480Q191 453 172 402Q152 350 152 274Q152 193 176 141Q200 88 243 64Q285 40 339 40Q392 40 430 59Q468 78 498 114L514 100Q482 46 430 15Q378 -15 308 -15Z"/>
+<path id="g2" d="M226 -15Q175 -15 133 -4Q92 6 51 27L53 150H101L128 19L87 22V58Q116 39 147 29Q178 18 220 18Q284 18 317 44Q350 69 350 111Q350 147 328 170Q306 193 245 212L192 231Q130 252 93 288Q57 324 57 382Q57 449 108 494Q160 539 255 539Q301 539 338 528Q375 517 414 494L409 382H365L336 505L372 497V465Q341 486 314 495Q288 505 256 505Q201 505 173 481Q144 456 144 417Q144 383 167 361Q190 338 245 320L298 302Q374 276 407 239Q440 201 440 147Q440 100 416 63Q391 26 343 6Q296 -15 226 -15Z"/>
+<path id="g3" d="M160 485V523H350V485ZM239 -15Q173 -15 141 19Q108 52 108 123Q108 149 109 169Q109 189 109 217V485H14V516L130 526L111 512L147 681H215L211 508V496V120Q211 75 229 55Q246 35 279 35Q300 35 316 41Q333 48 353 61L368 44Q347 15 315 0Q284 -15 239 -15Z"/>
+</defs>
+<rect class="paper" width="100%" height="42"/><rect class="edge" x="0" y="12" width="1" height="18"/><svg x="50%" y="21" width="1" height="1" overflow="visible"><g class="full"><g transform="translate(13 0)"><g transform="translate(-44.507 -9) scale(0.75)"><path d="M3 6H10M14 6H21M3 12H6M10 12H21M3 18H14M18 18H21M14 6a2 2 0 1 1-4 0a2 2 0 1 1 4 0M10 12a2 2 0 1 1-4 0a2 2 0 1 1 4 0M18 18a2 2 0 1 1-4 0a2 2 0 1 1 4 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(-18.507 5.18)"><g class="ink" transform="translate(0 0) scale(0.0148 -0.0148)"><use href="#g0" x="0"/><use href="#g1" x="599"/><use href="#g2" x="1155"/><use href="#g3" x="1638"/><use href="#g2" x="2018"/></g></g></g></g><g class="plain"><g transform="translate(-18.507 5.18)"><g class="ink" transform="translate(0 0) scale(0.0148 -0.0148)"><use href="#g0" x="0"/><use href="#g1" x="599"/><use href="#g2" x="1155"/><use href="#g3" x="1638"/><use href="#g2" x="2018"/></g></g></g><g class="mini"><g transform="translate(-16.882 4.725)"><g class="ink" transform="translate(0 0) scale(0.0135 -0.0135)"><use href="#g0" x="0"/><use href="#g1" x="599"/><use href="#g2" x="1155"/><use href="#g3" x="1638"/><use href="#g2" x="2018"/></g></g></g><g class="tiny"><g transform="translate(-15.381 4.305)"><g class="ink" transform="translate(0 0) scale(0.0123 -0.0123)"><use href="#g0" x="0"/><use href="#g1" x="599"/><use href="#g2" x="1155"/><use href="#g3" x="1638"/><use href="#g2" x="2018"/></g></g></g></svg>
+</svg>

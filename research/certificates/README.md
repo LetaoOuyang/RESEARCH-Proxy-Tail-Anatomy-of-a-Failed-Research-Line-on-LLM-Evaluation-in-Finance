@@ -1,6 +1,6 @@
 # Accuracy and macro-F1 under shared shard contamination
 
-[Mathematical argument](../theory/collective_metrics.md) · [Checker](collective.py) · [Examples](run_examples.py) · [Tests](test_collective.py) · [Audit planning](../planning/README.md)
+<p><a href="../theory/collective_metrics.md" title="Mathematical argument"><img src="../../assets/readme/guide/proof.svg" alt="Mathematical argument" width="18%" height="42" align="top"></a><a href="collective.py" title="Checker"><img src="../../assets/readme/guide/check.svg" alt="Checker" width="22%" height="42" align="top"></a><a href="run_examples.py" title="Examples"><img src="../../assets/readme/guide/examples.svg" alt="Examples" width="27%" height="42" align="top"></a><a href="test_collective.py" title="Tests"><img src="../../assets/readme/guide/tests.svg" alt="Tests" width="16%" height="42" align="top"></a><a href="../planning/README.md" title="Audit planning"><img src="../../assets/readme/guide/plan.svg" alt="Audit planning" width="17%" height="42" align="top"></a></p>
 
 A contaminated shard can affect many test points at once. This checker selects a common set of affected shard heads across the entire test set, then bounds accuracy and macro-F1 under the allowed changes to those heads.
 

@@ -2,7 +2,8 @@
 
 **Letao (Theodore) Ouyang** · Independent research · November 2026
 
-[Read the report (PDF)](Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf) · [LaTeX](src/main.tex) · [Source files](src/) · [Bibliography](src/references.bib) · [Research record](../research/README.md) · [Citation](../CITATION.cff)
+<p><a href="Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf" title="Read the report (PDF)"><img src="../assets/readme/guide/report-pdf.svg" alt="Read the report (PDF)" width="33%" height="42" align="top"></a><a href="src/main.tex" title="LaTeX"><img src="../assets/readme/guide/latex.svg" alt="LaTeX" width="33%" height="42" align="top"></a><a href="src/" title="Source files"><img src="../assets/readme/guide/files.svg" alt="Source files" width="34%" height="42" align="top"></a><br>
+<a href="src/references.bib" title="Bibliography"><img src="../assets/readme/guide/references.svg" alt="Bibliography" width="33%" height="42" align="top"></a><a href="../research/README.md" title="Research record"><img src="../assets/readme/guide/record.svg" alt="Research record" width="33%" height="42" align="top"></a><a href="../CITATION.cff" title="Citation"><img src="../assets/readme/guide/citation.svg" alt="Citation" width="34%" height="42" align="top"></a></p>
 
 This ten-page report reconstructs five stages of research on financial LLM evaluation. It follows the decisions behind four changes of direction and asks how early the evidence justified stopping.
 

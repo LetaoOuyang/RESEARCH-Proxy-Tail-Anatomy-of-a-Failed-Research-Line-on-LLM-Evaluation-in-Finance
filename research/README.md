@@ -1,6 +1,6 @@
 # Research records
 
-[Report](../report/Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf) · [Research route](../docs/research-route.md) · [Reproduction guide](../REPRODUCE.md) · [Repository](../README.md)
+<p><a href="../report/Proxy-Tail-Anatomy-of-a-Failed-Research-Line-on-LLM-Evaluation-in-Finance.pdf" title="Report"><img src="../assets/readme/guide/report.svg" alt="Report" width="22%" height="42" align="top"></a><a href="../docs/research-route.md" title="Research route"><img src="../assets/readme/guide/map.svg" alt="Research route" width="22%" height="42" align="top"></a><a href="../REPRODUCE.md" title="Reproduction guide"><img src="../assets/readme/guide/reproduce.svg" alt="Reproduction guide" width="33%" height="42" align="top"></a><a href="../README.md" title="Repository"><img src="../assets/readme/guide/project.svg" alt="Repository" width="23%" height="42" align="top"></a></p>
 
 The five stages below follow the report. Each entry leads from the original question to its decision, then to the calculations and evidence behind it.
 
@@ -36,7 +36,17 @@ The [theory and lexical baseline](tail_screening/one_page.md) explain the calcul
 
 The reference ranking proved unstable. In the [pilot](tail_screening/agent_pilot.md), two negative lists of 12 and 14 headlines shared one item. After aggregation, one of eight checks on 128 fresh headlines still fell short, with negative-tail recall of 11/14 against an 80% threshold.
 
-[Final assessment](tail_screening/SUMMARY.md) · [Protocol](tail_screening/methods_protocol.md) · [32-item study](tail_screening/stage1_report.md) · [128-item confirmation](tail_screening/stage2_report.md) · [Validation results](tail_screening/validation_stage2.json) · [Reproduce](tail_screening/REPRODUCE_CURRENT.md)
+<details>
+<summary>Study protocol and validation</summary>
+
+- [Final assessment](tail_screening/SUMMARY.md)
+- [Protocol](tail_screening/methods_protocol.md)
+- [32-item study](tail_screening/stage1_report.md)
+- [128-item confirmation](tail_screening/stage2_report.md)
+- [Validation results](tail_screening/validation_stage2.json)
+- [Reproduce](tail_screening/REPRODUCE_CURRENT.md)
+
+</details>
 
 The records call the models Luna and Sol. With the [row-level files](private/README.md) in place, this independent check compares the saved measurements with the original outputs without rewriting them.
 
@@ -50,7 +60,17 @@ One model scored 1,000 financial headlines on a 0–100 scale in eight independe
 
 Single-run reliability was 0.975. Top-decile overlap rose from 84–87% for individual runs to 91–92% for four-run averages, within 3.3 percentage points of the reliability-based prediction. The formal verdict was **inconclusive**. In two rounds, 22 items tied at the positive boundary against a pre-registered limit of 20.
 
-[Summary](absolute_scoring/ONE_PAGE.md) · [Protocol](absolute_scoring/protocol.md) · [Report](absolute_scoring/REPORT.md) · [Calls](absolute_scoring/calls.jsonl) · [Analysis](absolute_scoring/analyze_scores.py) · [Reproduce](absolute_scoring/REPRODUCE.md)
+<details>
+<summary>Protocol and analysis files</summary>
+
+- [Summary](absolute_scoring/ONE_PAGE.md)
+- [Protocol](absolute_scoring/protocol.md)
+- [Report](absolute_scoring/REPORT.md)
+- [Calls](absolute_scoring/calls.jsonl)
+- [Analysis](absolute_scoring/analyze_scores.py)
+- [Reproduce](absolute_scoring/REPRODUCE.md)
+
+</details>
 
 ## Stage D · Two behavioural probes
 
@@ -58,7 +78,16 @@ Single-run reliability was 0.975. Top-decile overlap rose from 84–87% for indi
 
 **T3.** How does a model combine good and bad news? Across 3,360 scores on constructed items, truncated addition had held-out RMSE of 5.235 points, against 12.144 for simple averaging and 10.564 for the negativity-weighted model. The latter model supplied the only passing parameter gate. The [original decision](t3_combination/README.md) was to continue with a specification check. The subsequent project review found insufficient evidence for a mechanism.
 
-[Combination protocol](t3_combination/protocol.md) · [Full report](t3_combination/report.md) · [Scores](t3_combination/scores.csv) · [Results](t3_combination/results.json) · [Execution and recomputation](t3_combination/execution_notes.md)
+<details>
+<summary>Protocol, scores and replication</summary>
+
+- [Combination protocol](t3_combination/protocol.md)
+- [Full report](t3_combination/report.md)
+- [Scores](t3_combination/scores.csv)
+- [Results](t3_combination/results.json)
+- [Execution and recomputation](t3_combination/execution_notes.md)
+
+</details>
 
 T4 was not run.
 
@@ -78,17 +107,69 @@ T1e was planned and never run. Its second-dataset test moved into T1g.
 
 ## Record index
 
-**Methods** · [Theory](theory/) · [Literature](literature/) · [Certificates](certificates/) · [Planning](planning/) · [Independent checks](checks/)
+<details>
+<summary>Methods</summary>
 
-**Implementation** · [Snapshots](pit/) · [Numeric bounds](numeric/) · [XBRL](xbrl/) · [Data](data/) · [Evaluation](evaluation/) · [Experiments](experiments/)
+- [Theory](theory/)
+- [Literature](literature/)
+- [Certificates](certificates/)
+- [Planning](planning/)
+- [Independent checks](checks/)
 
-**Screening** · [Baseline code](real_baseline/) · [Baseline rows](private/real_baseline/) · [Screening](tail_screening/) · [Pilot](private/agent_tail_pilot/) · [Methods](private/agent_tail_methods/)
+</details>
 
-**Probes** · [Magnitude](t2_magnitude/) · [Combination](t3_combination/)
+<details>
+<summary>Implementation</summary>
 
-**Rounding** · [Initial audit](t1_rounding/) · [Rule](t1a_law/) · [Constraints](t1b_tighten/) · [Scoring](t1c_models/) · [Awareness](t1d_precision/) · [Prior work](t1f_novelty/) · [Consequences](t1g_consequence/)
+- [Snapshots](pit/)
+- [Numeric bounds](numeric/)
+- [XBRL](xbrl/)
+- [Data](data/)
+- [Evaluation](evaluation/)
+- [Experiments](experiments/)
 
-**Short reports** · [T1a](t1a_law/ONE_PAGE.md) · [T1b](t1b_tighten/ONE_PAGE.md) · [T1c](t1c_models/ONE_PAGE.md)
+</details>
+
+<details>
+<summary>Screening</summary>
+
+- [Baseline code](real_baseline/)
+- [Baseline rows](private/real_baseline/)
+- [Screening](tail_screening/)
+- [Pilot](private/agent_tail_pilot/)
+- [Methods](private/agent_tail_methods/)
+
+</details>
+
+<details>
+<summary>Probes</summary>
+
+- [Magnitude](t2_magnitude/)
+- [Combination](t3_combination/)
+
+</details>
+
+<details>
+<summary>Rounding</summary>
+
+- [Initial audit](t1_rounding/)
+- [Rule](t1a_law/)
+- [Constraints](t1b_tighten/)
+- [Scoring](t1c_models/)
+- [Awareness](t1d_precision/)
+- [Prior work](t1f_novelty/)
+- [Consequences](t1g_consequence/)
+
+</details>
+
+<details>
+<summary>Short reports</summary>
+
+- [T1a](t1a_law/ONE_PAGE.md)
+- [T1b](t1b_tighten/ONE_PAGE.md)
+- [T1c](t1c_models/ONE_PAGE.md)
+
+</details>
 
 ## Reading the records
 

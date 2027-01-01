@@ -1,6 +1,6 @@
 # T1a · From displayed digits to answer precision
 
-[One-page summary](ONE_PAGE.md) · [Proofs](PROOFS.md) · [Rule implementation](law_core.py) · [Empirical review](empirical_review.md) · [Prior work](LITERATURE.md)
+<p><a href="ONE_PAGE.md" title="One-page summary"><img src="../../assets/readme/guide/summary.svg" alt="One-page summary" width="26%" height="42" align="top"></a><a href="PROOFS.md" title="Proofs"><img src="../../assets/readme/guide/proofs.svg" alt="Proofs" width="18%" height="42" align="top"></a><a href="law_core.py" title="Rule implementation"><img src="../../assets/readme/guide/code.svg" alt="Rule implementation" width="16%" height="42" align="top"></a><a href="empirical_review.md" title="Empirical review"><img src="../../assets/readme/guide/review.svg" alt="Empirical review" width="21%" height="42" align="top"></a><a href="LITERATURE.md" title="Prior work"><img src="../../assets/readme/guide/sources.svg" alt="Prior work" width="19%" height="42" align="top"></a></p>
 
 **At a 1% audit tolerance, a first-order rule with no fitted parameters agreed with the exact classification on all 5,337 analysable FinQA questions.** It also made errors at other tolerances. The agreement at 1% is an empirical result on this collection.
 

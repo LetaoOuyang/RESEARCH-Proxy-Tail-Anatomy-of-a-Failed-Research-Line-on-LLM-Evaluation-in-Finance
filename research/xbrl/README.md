@@ -1,6 +1,7 @@
 # A restricted offline parser for inline XBRL
 
-[Parser](parse_local.py) · [Synthetic fixture](synthetic_fixture.xml) · [Example output](example_result.json) · [Tests](test_parse_local.py) · [Research record](record.md) · [Compute budget](budget.md)
+<p><a href="parse_local.py" title="Parser"><img src="../../assets/readme/guide/parser.svg" alt="Parser" width="34%" height="42" align="top"></a><a href="synthetic_fixture.xml" title="Synthetic fixture"><img src="../../assets/readme/guide/fixture.svg" alt="Synthetic fixture" width="32%" height="42" align="top"></a><a href="example_result.json" title="Example output"><img src="../../assets/readme/guide/output.svg" alt="Example output" width="34%" height="42" align="top"></a><br>
+<a href="test_parse_local.py" title="Tests"><img src="../../assets/readme/guide/tests-lead.svg" alt="Tests" width="34%" height="42" align="top"></a><a href="record.md" title="Research record"><img src="../../assets/readme/guide/record-link.svg" alt="Research record" width="32%" height="42" align="top"></a><a href="budget.md" title="Compute budget"><img src="../../assets/readme/guide/budget.svg" alt="Compute budget" width="34%" height="42" align="top"></a></p>
 
 This prototype reads a local XML file, extracts supported numeric facts and computes exact declared values with conditional rounding intervals. The four hand-written facts exercise the parsing rules and rejection paths. Real-filing coverage and error rates remain unmeasured.
 

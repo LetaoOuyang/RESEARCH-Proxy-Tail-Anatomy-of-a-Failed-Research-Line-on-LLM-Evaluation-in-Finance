@@ -1,6 +1,6 @@
 # Planning a fixed-size contamination audit
 
-[Frontier calculation](audit_frontier.py) · [Research record](record.md) · [Computed frontier](frontier_results.json) · [Tests](test_audit_frontier.py) · [Metric bounds](../certificates/README.md)
+<p><a href="audit_frontier.py" title="Frontier calculation"><img src="../../assets/readme/guide/frontier.svg" alt="Frontier calculation" width="26%" height="42" align="top"></a><a href="record.md" title="Research record"><img src="../../assets/readme/guide/record-link.svg" alt="Research record" width="21%" height="42" align="top"></a><a href="frontier_results.json" title="Computed frontier"><img src="../../assets/readme/guide/results-link.svg" alt="Computed frontier" width="20%" height="42" align="top"></a><a href="test_audit_frontier.py" title="Tests"><img src="../../assets/readme/guide/tests.svg" alt="Tests" width="15%" height="42" align="top"></a><a href="../certificates/README.md" title="Metric bounds"><img src="../../assets/readme/guide/limits.svg" alt="Metric bounds" width="18%" height="42" align="top"></a></p>
 
 Given a finite population, fixed test predictions and a target fraction of stable labels, the planner finds the smallest audit size that would establish the target **if the audit found zero contaminated documents**.
 
@@ -51,11 +51,25 @@ The later calculations ask when knowing the location of contamination improves o
 
 **Localisation.** The [protocol](LOCALIZATION_PROTOCOL.md) covers 20 original threshold comparisons, eight conjunctive constructions, 16 star constructions and four cases with analytic bounds only. The strong simple control is `min(Box, TotalK)`. The four bounds-only cases do not establish globally optimal numerical solutions.
 
-[Comparison table](localization_table.md) · [Results](localization_results.json) · [Implementation](run_localization.py)
+<details>
+<summary>Comparison data and implementation</summary>
+
+- [Comparison table](localization_table.md)
+- [Results](localization_results.json)
+- [Implementation](run_localization.py)
+
+</details>
 
 **Randomisation.** The [protocol](RANDOMIZATION_PROTOCOL.md) evaluates 32 homogeneous threshold constructions. It computes the exact risk at the proposed audit size, the risk with one fewer document and the minimum sample size. The calculation consumes the completed localisation results.
 
-[Comparison table](randomization_table.md) · [Results](randomization_results.json) · [Proof](../theory/randomized_audit.md)
+<details>
+<summary>Comparison data and proof</summary>
+
+- [Comparison table](randomization_table.md)
+- [Results](randomization_results.json)
+- [Proof](../theory/randomized_audit.md)
+
+</details>
 
 With the preceding threshold inputs in place, run the two calculations in order.
 

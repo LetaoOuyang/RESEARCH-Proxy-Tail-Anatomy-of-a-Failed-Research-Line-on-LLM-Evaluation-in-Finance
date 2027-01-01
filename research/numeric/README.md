@@ -1,6 +1,7 @@
 # Probability bounds for finite semantic interpretations
 
-[Protocol](PROTOCOL.md) · [Mathematical argument](../theory/semantic_envelopes.md) · [Implementation](semantic_envelope.py) · [Check record](record.md) · [Results](results.json) · [Tests](test_semantic_envelope.py)
+<p><a href="PROTOCOL.md" title="Protocol"><img src="../../assets/readme/guide/protocol.svg" alt="Protocol" width="34%" height="42" align="top"></a><a href="../theory/semantic_envelopes.md" title="Mathematical argument"><img src="../../assets/readme/guide/proof-link.svg" alt="Mathematical argument" width="32%" height="42" align="top"></a><a href="semantic_envelope.py" title="Implementation"><img src="../../assets/readme/guide/code.svg" alt="Implementation" width="34%" height="42" align="top"></a><br>
+<a href="record.md" title="Check record"><img src="../../assets/readme/guide/run-log.svg" alt="Check record" width="34%" height="42" align="top"></a><a href="results.json" title="Results"><img src="../../assets/readme/guide/results.svg" alt="Results" width="32%" height="42" align="top"></a><a href="test_semantic_envelope.py" title="Tests"><img src="../../assets/readme/guide/tests.svg" alt="Tests" width="34%" height="42" align="top"></a></p>
 
 Given a finite set of interpretations and a fixed affine ordered-logit model, this checker bounds each class probability over every permitted input. It keeps uncertainty about the input separate from numerical error in the probability calculation.
 

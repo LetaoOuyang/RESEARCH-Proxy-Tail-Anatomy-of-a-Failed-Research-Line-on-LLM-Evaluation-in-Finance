@@ -1,0 +1,364 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="536" role="img" aria-labelledby="title description">
+<title id="title">Does rounding actually change the score?</title>
+<desc id="description">Does rounding actually change the score? 123 of 1,147 test questions could move beyond my 1% tolerance. Separate the audit threshold from the scoring rule. Both programs start from the same printed numbers. Check the rejected answers against that rule. Input rounding alone explained 0 of 68 rejections in 392 responses. Trace changes to the digits in the output. I kept the precision rule and dropped the claim that uncertain inputs explained the rejections.</desc>
+<style>
+
+.page{fill:#f7f9fc}.ink{fill:#292f3b}.blue{fill:#48547c}.minor{fill:#516281}
+.pen{stroke:#48547c}.river{stroke:#749dd0}.wire{stroke:#92aad1}.hint{stroke:#bbcbe2}
+.mist{fill:#cfe7f8}.sea{fill:#749dd0}.mistline{fill:#dce5f1}
+.band{fill:#e7edf5}.white{fill:#fff}
+@media (prefers-color-scheme:dark){
+ .page{fill:#161d29}.ink{fill:#eff2f7}.blue{fill:#cfe7f8}.minor{fill:#b0c1d9}
+ .pen{stroke:#cfe7f8}.river{stroke:#92aad1}.wire{stroke:#647ea7}.hint{stroke:#384d70}
+ .mist{fill:#33466a}.sea{fill:#90b2de}.mistline{fill:#30435e}
+ .band{fill:#222f45}.white{fill:#151f30}
+}
+text{font-family:"Segoe UI",system-ui,sans-serif}
+.heading,.topic{font-family:Georgia,"Charter","Times New Roman",serif}
+.topic{font-weight:600}
+.caps{font-weight:650;letter-spacing:1.55px}
+.em{font-weight:600}
+.layout{display:none}
+.l0{display:inline}
+@media(min-width:298px){.l0{display:none}.l1{display:inline}}
+@media(min-width:342px){.l1{display:none}.l2{display:inline}}
+@media(min-width:412px){.l2{display:none}.l3{display:inline}}
+@media(min-width:530px){.l3{display:none}.l4{display:inline}}
+@media(min-width:690px){.l4{display:none}.l5{display:inline}}
+@media(min-width:810px){.l5{display:none}.l6{display:inline}}
+@media(min-width:968px){.l6{display:none}.l7{display:inline}}
+</style>
+<rect class="page" width="100%" height="100%"/>
+<g class="layout l0">
+<g transform="translate(16 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="40" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="16" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="18" text-anchor="start">Does rounding actually</text></svg>
+<svg x="16" y="75.06" width="1" height="1" overflow="visible"><text class="ink heading" font-size="18" text-anchor="start">change the score?</text></svg>
+<path d="M20 88.06L20 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 104.06L42 104.06" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="104.06" r="5.5" class="sea"/><circle cx="20" cy="104.06" r="3.6" class="page"/><circle cx="20" cy="104.06" r="2" class="blue"/>
+<svg x="52" y="109.06" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Test the inputs</text></svg>
+<svg x="52" y="129.74" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.25" text-anchor="start">123 of 1,147 test questions could</text></svg>
+<svg x="52" y="145.42000000000002" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.25" text-anchor="start">move beyond my 1% tolerance.</text></svg>
+<path d="M52 160.9h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="165.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.25" text-anchor="start">Separate the audit threshold</text></svg>
+<svg x="68" y="180.78" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.25" text-anchor="start">from the scoring rule.</text></svg>
+<path d="M20 221.373L42 221.373" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="221.373" r="5.5" class="sea"/><circle cx="20" cy="221.373" r="3.6" class="page"/><circle cx="20" cy="221.373" r="2" class="blue"/>
+<svg x="52" y="226.37333333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Read the scorer</text></svg>
+<svg x="52" y="248.20333333333335" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">Both programs start from the</text></svg>
+<svg x="52" y="265.03333333333336" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">same printed numbers.</text></svg>
+<path d="M52 281.663h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="285.86333333333334" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.75" text-anchor="start">Check the rejected answers</text></svg>
+<svg x="68" y="302.6933333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.75" text-anchor="start">against that rule.</text></svg>
+<path d="M20 338.687L42 338.687" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="338.687" r="5.5" class="sea"/><circle cx="20" cy="338.687" r="3.6" class="page"/><circle cx="20" cy="338.687" r="2" class="blue"/>
+<svg x="52" y="343.68666666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Inspect the failures</text></svg>
+<svg x="52" y="364.0466666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">Input rounding alone explained 0</text></svg>
+<svg x="52" y="379.4066666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">of 68 rejections in 392 responses.</text></svg>
+<path d="M52 394.567h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="398.76666666666665" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">Trace changes to the digits in</text></svg>
+<svg x="68" y="414.12666666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">the output.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M20 436L20 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="453" r="3" class="blue"/>
+<svg x="34" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.35" text-anchor="start">A change of plan</text></svg>
+<svg x="16" y="482.83" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">I kept the precision rule and dropped</text></svg>
+<svg x="16" y="499.65999999999997" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">the claim that uncertain inputs</text></svg>
+<svg x="16" y="516.49" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">explained the rejections.</text></svg>
+</g>
+<g class="layout l1">
+<g transform="translate(16 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="40" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="94.63%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">FinQA</text></svg>
+<svg x="16" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="19" text-anchor="start">Does rounding actually</text></svg>
+<svg x="16" y="76.22999999999999" width="1" height="1" overflow="visible"><text class="ink heading" font-size="19" text-anchor="start">change the score?</text></svg>
+<path d="M20 89.23L20 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 105.23L42 105.23" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="105.23" r="5.5" class="sea"/><circle cx="20" cy="105.23" r="3.6" class="page"/><circle cx="20" cy="105.23" r="2" class="blue"/>
+<svg x="52" y="110.22999999999999" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Test the inputs</text></svg>
+<svg x="52" y="132.786" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">123 of 1,147 test questions could</text></svg>
+<svg x="52" y="150.342" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">move beyond my 1% tolerance.</text></svg>
+<path d="M52 167.698h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="171.898" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">Separate the audit threshold</text></svg>
+<svg x="68" y="189.454" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">from the scoring rule.</text></svg>
+<path d="M20 222.153L42 222.153" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="222.153" r="5.5" class="sea"/><circle cx="20" cy="222.153" r="3.6" class="page"/><circle cx="20" cy="222.153" r="2" class="blue"/>
+<svg x="52" y="227.1533333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Read the scorer</text></svg>
+<svg x="52" y="249.70933333333332" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">Both programs start from the same</text></svg>
+<svg x="52" y="267.26533333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">printed numbers.</text></svg>
+<path d="M52 284.621h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="288.8213333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">Check the rejected answers</text></svg>
+<svg x="68" y="306.3773333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">against that rule.</text></svg>
+<path d="M20 339.077L42 339.077" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="339.077" r="5.5" class="sea"/><circle cx="20" cy="339.077" r="3.6" class="page"/><circle cx="20" cy="339.077" r="2" class="blue"/>
+<svg x="52" y="344.07666666666665" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Inspect the failures</text></svg>
+<svg x="52" y="366.63266666666664" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">Input rounding alone explained 0 of</text></svg>
+<svg x="52" y="384.1886666666666" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">68 rejections in 392 responses.</text></svg>
+<path d="M52 401.545h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="405.74466666666666" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">Trace changes to the digits in the</text></svg>
+<svg x="68" y="423.30066666666664" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">output.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M20 436L20 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="453" r="3" class="blue"/>
+<svg x="34" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.9" text-anchor="start">A change of plan</text></svg>
+<svg x="16" y="483.556" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">I kept the precision rule and dropped the</text></svg>
+<svg x="16" y="501.11199999999997" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">claim that uncertain inputs explained the</text></svg>
+<svg x="16" y="518.668" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">rejections.</text></svg>
+</g>
+<g class="layout l2">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="93.86%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">FinQA</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="21" text-anchor="start">Does rounding actually</text></svg>
+<svg x="21" y="78.57" width="1" height="1" overflow="visible"><text class="ink heading" font-size="21" text-anchor="start">change the score?</text></svg>
+<path d="M25 91.57L25 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 107.57L57 107.57" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="107.57" r="5.5" class="sea"/><circle cx="25" cy="107.57" r="3.6" class="page"/><circle cx="25" cy="107.57" r="2" class="blue"/>
+<svg x="67" y="112.57" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Test the inputs</text></svg>
+<svg x="90%" y="106.57" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><path d="M11 8V34M61 8V34M11 21H61" fill="none" class="river" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 13V29M44 13V29M28 21H44" fill="none" class="pen" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="21" r="3.5" class="blue"/></g></g></svg>
+<svg x="67" y="136.314" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">123 of 1,147 test questions could</text></svg>
+<svg x="67" y="155.058" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">move beyond my 1% tolerance.</text></svg>
+<path d="M67 173.602h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="177.802" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">Separate the audit threshold from</text></svg>
+<svg x="83" y="196.546" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">the scoring rule.</text></svg>
+<path d="M25 223.713L57 223.713" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="223.713" r="5.5" class="sea"/><circle cx="25" cy="223.713" r="3.6" class="page"/><circle cx="25" cy="223.713" r="2" class="blue"/>
+<svg x="67" y="228.7133333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Read the scorer</text></svg>
+<svg x="90%" y="222.7133333333333" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="67" y="252.4573333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">Both programs start from the same</text></svg>
+<svg x="67" y="271.2013333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">printed numbers.</text></svg>
+<path d="M67 289.745h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="293.94533333333334" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">Check the rejected answers</text></svg>
+<svg x="83" y="312.68933333333337" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">against that rule.</text></svg>
+<path d="M25 339.857L57 339.857" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="339.857" r="5.5" class="sea"/><circle cx="25" cy="339.857" r="3.6" class="page"/><circle cx="25" cy="339.857" r="2" class="blue"/>
+<svg x="67" y="344.8566666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Inspect the failures</text></svg>
+<svg x="90%" y="338.8566666666667" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><circle cx="10" cy="21" r="2.3" class="sea"/><circle cx="20" cy="21" r="2.3" class="sea"/><circle cx="30" cy="21" r="2.3" class="sea"/><circle cx="40" cy="21" r="2.3" class="sea"/><circle cx="50" cy="21" r="2.3" class="sea"/><circle cx="60" cy="21" r="2.3" class="sea"/><circle cx="33" cy="18" r="13.5" class="blue"/><circle cx="33" cy="18" r="11.8" class="page"/><path d="M43 27L55 39" fill="none" class="pen" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="29" cy="18" r="2.4" class="blue"/><circle cx="37" cy="18" r="2.4" class="blue"/></g></g></svg>
+<svg x="67" y="368.6006666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">Input rounding alone explained 0 of</text></svg>
+<svg x="67" y="387.34466666666674" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">68 rejections in 392 responses.</text></svg>
+<path d="M67 405.889h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="410.08866666666665" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">Trace changes to the digits in the</text></svg>
+<svg x="83" y="428.8326666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">output.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M25 436L25 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="453" r="3" class="blue"/>
+<svg x="39" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.8" text-anchor="start">A change of plan</text></svg>
+<svg x="21" y="484.744" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">I kept the precision rule and dropped the</text></svg>
+<svg x="21" y="503.48800000000006" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">claim that uncertain inputs explained the</text></svg>
+<svg x="21" y="522.232" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">rejections.</text></svg>
+</g>
+<g class="layout l3">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="94.90%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">FinQA</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="22" text-anchor="start">Does rounding actually change</text></svg>
+<svg x="21" y="79.74" width="1" height="1" overflow="visible"><text class="ink heading" font-size="22" text-anchor="start">the score?</text></svg>
+<path d="M25 92.74L25 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 108.74L57 108.74" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="108.74" r="5.5" class="sea"/><circle cx="25" cy="108.74" r="3.6" class="page"/><circle cx="25" cy="108.74" r="2" class="blue"/>
+<svg x="67" y="113.74" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Test the inputs</text></svg>
+<svg x="90%" y="107.74" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M11 8V34M61 8V34M11 21H61" fill="none" class="river" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 13V29M44 13V29M28 21H44" fill="none" class="pen" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="21" r="3.5" class="blue"/></g></g></svg>
+<svg x="67" y="137.62" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">123 of 1,147 test questions could move beyond</text></svg>
+<svg x="67" y="156.5" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">my 1% tolerance.</text></svg>
+<path d="M67 175.18h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="179.38" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">Separate the audit threshold from the</text></svg>
+<svg x="83" y="198.26" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">scoring rule.</text></svg>
+<path d="M25 224.493L57 224.493" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="224.493" r="5.5" class="sea"/><circle cx="25" cy="224.493" r="3.6" class="page"/><circle cx="25" cy="224.493" r="2" class="blue"/>
+<svg x="67" y="229.49333333333334" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Read the scorer</text></svg>
+<svg x="90%" y="223.49333333333334" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="67" y="253.37333333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">Both programs start from the same printed</text></svg>
+<svg x="67" y="272.25333333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.75" text-anchor="start">numbers.</text></svg>
+<path d="M67 290.933h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="295.1333333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">Check the rejected answers against that</text></svg>
+<svg x="83" y="314.0133333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.75" text-anchor="start">rule.</text></svg>
+<path d="M25 340.247L57 340.247" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="340.247" r="5.5" class="sea"/><circle cx="25" cy="340.247" r="3.6" class="page"/><circle cx="25" cy="340.247" r="2" class="blue"/>
+<svg x="67" y="345.24666666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Inspect the failures</text></svg>
+<svg x="90%" y="339.24666666666667" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><circle cx="10" cy="21" r="2.3" class="sea"/><circle cx="20" cy="21" r="2.3" class="sea"/><circle cx="30" cy="21" r="2.3" class="sea"/><circle cx="40" cy="21" r="2.3" class="sea"/><circle cx="50" cy="21" r="2.3" class="sea"/><circle cx="60" cy="21" r="2.3" class="sea"/><circle cx="33" cy="18" r="13.5" class="blue"/><circle cx="33" cy="18" r="11.8" class="page"/><path d="M43 27L55 39" fill="none" class="pen" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="29" cy="18" r="2.4" class="blue"/><circle cx="37" cy="18" r="2.4" class="blue"/></g></g></svg>
+<svg x="67" y="370.0466666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">Input rounding alone explained 0 of 68</text></svg>
+<svg x="67" y="389.8466666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">rejections in 392 responses.</text></svg>
+<path d="M67 409.447h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="413.64666666666665" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="start">Trace changes to the digits in the output.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M25 436L25 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="453" r="3" class="blue"/>
+<svg x="39" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.6" text-anchor="start">A change of plan</text></svg>
+<svg x="21" y="485.8" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">I kept the precision rule and dropped the claim that</text></svg>
+<svg x="21" y="505.6" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">uncertain inputs explained the rejections.</text></svg>
+</g>
+<g class="layout l4">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96.04%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">FinQA</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="24" text-anchor="start">Does rounding actually change the score?</text></svg>
+<path d="M25 67L25 442" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 83L57 83" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="83" r="5.5" class="sea"/><circle cx="25" cy="83" r="3.6" class="page"/><circle cx="25" cy="83" r="2" class="blue"/>
+<svg x="67" y="88.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Test the inputs</text></svg>
+<svg x="90%" y="82.0" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M11 8V34M61 8V34M11 21H61" fill="none" class="river" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 13V29M44 13V29M28 21H44" fill="none" class="pen" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="21" r="3.5" class="blue"/></g></g></svg>
+<svg x="67" y="114.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">123 of 1,147 test questions could move beyond my 1%</text></svg>
+<svg x="67" y="135.24" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">tolerance.</text></svg>
+<path d="M67 156.16h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="160.36" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Separate the audit threshold from the scoring rule.</text></svg>
+<path d="M25 209L57 209" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="209" r="5.5" class="sea"/><circle cx="25" cy="209" r="3.6" class="page"/><circle cx="25" cy="209" r="2" class="blue"/>
+<svg x="67" y="214.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Read the scorer</text></svg>
+<svg x="90%" y="208.0" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="67" y="240.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">Both programs start from the same printed numbers.</text></svg>
+<path d="M67 261.04h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="265.24" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Check the rejected answers against that rule.</text></svg>
+<path d="M25 335L57 335" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="335" r="5.5" class="sea"/><circle cx="25" cy="335" r="3.6" class="page"/><circle cx="25" cy="335" r="2" class="blue"/>
+<svg x="67" y="340.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Inspect the failures</text></svg>
+<svg x="90%" y="334.0" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><circle cx="10" cy="21" r="2.3" class="sea"/><circle cx="20" cy="21" r="2.3" class="sea"/><circle cx="30" cy="21" r="2.3" class="sea"/><circle cx="40" cy="21" r="2.3" class="sea"/><circle cx="50" cy="21" r="2.3" class="sea"/><circle cx="60" cy="21" r="2.3" class="sea"/><circle cx="33" cy="18" r="13.5" class="blue"/><circle cx="33" cy="18" r="11.8" class="page"/><path d="M43 27L55 39" fill="none" class="pen" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="29" cy="18" r="2.4" class="blue"/><circle cx="37" cy="18" r="2.4" class="blue"/></g></g></svg>
+<svg x="67" y="366.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">Input rounding alone explained 0 of 68 rejections in 392</text></svg>
+<svg x="67" y="387.24" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">responses.</text></svg>
+<path d="M67 408.16h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="412.36" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Trace changes to the digits in the output.</text></svg>
+<rect class="band" width="100%" y="445" height="91"/>
+<path d="M25 441L25 457" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="458" r="3" class="blue"/>
+<svg x="39" y="465.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15.6" text-anchor="start">A change of plan</text></svg>
+<svg x="21" y="492.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">I kept the precision rule and dropped the claim that uncertain</text></svg>
+<svg x="21" y="513.24" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">inputs explained the rejections.</text></svg>
+</g>
+<g class="layout l5">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">FinQA</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="26" text-anchor="middle">Does rounding actually change the score?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M11 8V34M61 8V34M11 21H61" fill="none" class="river" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 13V29M44 13V29M28 21H44" fill="none" class="pen" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="21" r="3.5" class="blue"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Test the inputs</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">123 of 1,147 test questions</text></svg>
+<svg x="16.667%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">could move beyond my 1%</text></svg>
+<svg x="16.667%" y="289.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">tolerance.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Separate the audit</text></svg>
+<svg x="16.667%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">threshold from the scoring</text></svg>
+<svg x="16.667%" y="408.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">rule.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Read the scorer</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">Both programs start from</text></svg>
+<svg x="50%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">the same printed numbers.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Check the rejected</text></svg>
+<svg x="50%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">answers against that rule.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><circle cx="10" cy="21" r="2.3" class="sea"/><circle cx="20" cy="21" r="2.3" class="sea"/><circle cx="30" cy="21" r="2.3" class="sea"/><circle cx="40" cy="21" r="2.3" class="sea"/><circle cx="50" cy="21" r="2.3" class="sea"/><circle cx="60" cy="21" r="2.3" class="sea"/><circle cx="33" cy="18" r="13.5" class="blue"/><circle cx="33" cy="18" r="11.8" class="page"/><path d="M43 27L55 39" fill="none" class="pen" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="29" cy="18" r="2.4" class="blue"/><circle cx="37" cy="18" r="2.4" class="blue"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Inspect the failures</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">Input rounding alone</text></svg>
+<svg x="83.333%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">explained 0 of 68 rejections</text></svg>
+<svg x="83.333%" y="289.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">in 392 responses.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Trace changes to the digits</text></svg>
+<svg x="83.333%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">in the output.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="503" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">A change of plan</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">I kept the precision rule and dropped the claim that uncertain</text></svg>
+<svg x="28%" y="513.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">inputs explained the rejections.</text></svg>
+</g>
+<g class="layout l6">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">FinQA</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="28" text-anchor="middle">Does rounding actually change the score?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M11 8V34M61 8V34M11 21H61" fill="none" class="river" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 13V29M44 13V29M28 21H44" fill="none" class="pen" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="21" r="3.5" class="blue"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Test the inputs</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">123 of 1,147 test questions</text></svg>
+<svg x="16.667%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">could move beyond my 1%</text></svg>
+<svg x="16.667%" y="293.22" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">tolerance.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Separate the audit threshold</text></svg>
+<svg x="16.667%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">from the scoring rule.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Read the scorer</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">Both programs start from the</text></svg>
+<svg x="50%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">same printed numbers.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Check the rejected answers</text></svg>
+<svg x="50%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">against that rule.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><circle cx="10" cy="21" r="2.3" class="sea"/><circle cx="20" cy="21" r="2.3" class="sea"/><circle cx="30" cy="21" r="2.3" class="sea"/><circle cx="40" cy="21" r="2.3" class="sea"/><circle cx="50" cy="21" r="2.3" class="sea"/><circle cx="60" cy="21" r="2.3" class="sea"/><circle cx="33" cy="18" r="13.5" class="blue"/><circle cx="33" cy="18" r="11.8" class="page"/><path d="M43 27L55 39" fill="none" class="pen" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="29" cy="18" r="2.4" class="blue"/><circle cx="37" cy="18" r="2.4" class="blue"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Inspect the failures</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">Input rounding alone</text></svg>
+<svg x="83.333%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">explained 0 of 68 rejections in</text></svg>
+<svg x="83.333%" y="293.22" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">392 responses.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Trace changes to the digits in</text></svg>
+<svg x="83.333%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">the output.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="503" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">A change of plan</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="start">I kept the precision rule and dropped the claim that uncertain inputs</text></svg>
+<svg x="28%" y="515.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="start">explained the rejections.</text></svg>
+</g>
+<g class="layout l7">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">FinQA</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="30" text-anchor="middle">Does rounding actually change the score?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M11 8V34M61 8V34M11 21H61" fill="none" class="river" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 13V29M44 13V29M28 21H44" fill="none" class="pen" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="21" r="3.5" class="blue"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Test the inputs</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">123 of 1,147 test questions could</text></svg>
+<svg x="16.667%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">move beyond my 1% tolerance.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Separate the audit threshold from</text></svg>
+<svg x="16.667%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">the scoring rule.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M15 14H57M15 28H57" fill="none" class="pen" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="28" cy="14" r="4" class="sea"/><circle cx="44" cy="28" r="4" class="blue"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Read the scorer</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">Both programs start from the same</text></svg>
+<svg x="50%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">printed numbers.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Check the rejected answers</text></svg>
+<svg x="50%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">against that rule.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><circle cx="10" cy="21" r="2.3" class="sea"/><circle cx="20" cy="21" r="2.3" class="sea"/><circle cx="30" cy="21" r="2.3" class="sea"/><circle cx="40" cy="21" r="2.3" class="sea"/><circle cx="50" cy="21" r="2.3" class="sea"/><circle cx="60" cy="21" r="2.3" class="sea"/><circle cx="33" cy="18" r="13.5" class="blue"/><circle cx="33" cy="18" r="11.8" class="page"/><path d="M43 27L55 39" fill="none" class="pen" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="29" cy="18" r="2.4" class="blue"/><circle cx="37" cy="18" r="2.4" class="blue"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Inspect the failures</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">Input rounding alone explained 0 of</text></svg>
+<svg x="83.333%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">68 rejections in 392 responses.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Trace changes to the digits in the</text></svg>
+<svg x="83.333%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">output.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="503" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">A change of plan</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="start">I kept the precision rule and dropped the claim that uncertain inputs explained the</text></svg>
+<svg x="28%" y="515.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="start">rejections.</text></svg>
+</g>
+</svg>

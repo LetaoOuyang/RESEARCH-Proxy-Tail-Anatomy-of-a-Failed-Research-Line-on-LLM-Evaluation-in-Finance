@@ -1,6 +1,6 @@
 # Evaluating fixed sentiment predictions
 
-[Metric implementation](evaluate.py) · [Historical reconstruction](reconstruct.py) · [Tests](test_evaluate.py) · [Stage A reproduction](../REPRODUCE.md)
+<p><a href="evaluate.py" title="Metric implementation"><img src="../../assets/readme/guide/metrics.svg" alt="Metric implementation" width="27%" height="42" align="top"></a><a href="reconstruct.py" title="Historical reconstruction"><img src="../../assets/readme/guide/history.svg" alt="Historical reconstruction" width="23%" height="42" align="top"></a><a href="test_evaluate.py" title="Tests"><img src="../../assets/readme/guide/tests.svg" alt="Tests" width="19%" height="42" align="top"></a><a href="../REPRODUCE.md" title="Stage A reproduction"><img src="../../assets/readme/guide/reproduce.svg" alt="Stage A reproduction" width="31%" height="42" align="top"></a></p>
 
 This module reconstructs the earlier financial language-model project's public metrics and evaluates new sets of saved predictions. The two workflows run locally with Python 3.10 or later and NumPy. Neither requires model inference or access to old checkpoints.
 
